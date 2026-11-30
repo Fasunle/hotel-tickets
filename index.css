@@ -1,0 +1,34 @@
+:root {
+  --bg-color: hsl(41, 100%, 93%);
+  --primary: hsl(33, 15%, 15%);
+
+  --white: hsl(0, 0%, 100%);
+  --yellowSun: hsl(44, 84%, 75%);
+  --boldTerracotta: hsl(15, 74%, 41%);
+  --mediumBlue: hsl(230, 49%, 56%);
+  --mediumRose: hsl(340, 48%, 52%);
+
+  /* font families */
+  --font-fraunces: "Fraunces", serif;
+  --font-dm-sans: "DM Sans", sans-serif;
+  --font-dm-mono: "DM Mono", monospace;
+
+  /* font size */
+  --fontSize: 14px;
+
+  /* screen sizes */
+  --mobileScreen: 375px;
+  --desktopScreen: 1440px;
+
+}
+
+body {
+  background-color: var(--bg-color);
+  font-size: var(--fontSize);
+}
+
+.header {
+  color: var(--primary);
+  opacity: 50%;
+  font-size: 2rem;
+}
