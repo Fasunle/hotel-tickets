@@ -1,15 +1,33 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Hotel Booking Page </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,SOFT@1,9..144,50&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/reset.css">
+<link rel="stylesheet" href="./index.css">
+<link rel="stylesheet" href="style.css">  
+
+  <title>Frontend Mentor | Hotel booking confirmation page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
 </head>
 <body>
-    
-  
-    <nav class="sidebar">
+
+
+  <!-- Sidebar starts -->
+
+<nav class="sidebar">
          <div class="sidebar__header">
             <img src="images/illustration-sun.svg" alt="sun logo" >
             <h2 class="sidebar__header--text"><span class="sidebar__header--maison"><i>Maison</i></span> <p class="sidebar__header--soleil">Soleil</p></h2>
@@ -67,6 +85,129 @@
 
     </nav>
 
+
+  <!-- Sidebar ends -->
+
+  <!-- Main content starts -->
+   <main class="main_content">
+
+    <div class="mobile_header">
+      <div class="mobile_header--left">
+        <img src="./assets/images/illustration-sun.svg" alt="illustration sun">
+        <div>
+          <h1><span>Maison</span></h1>
+          <h1>Soleil</h1>
+        </div>
+      </div>
+
+      <div class="mobile_header--right"><img src="./assets/images/icon-menu.svg" alt="menu svg"></div>
+    </div>
+
+    <div  class="main_header">
+      <div class="main_header--left">
+      <p class="booking_confirmed">BOOKING · CONFIRMED</p>
+      <p class="greeting">Bienvenue, <span>Lucia.</span></p>
+
+    </div>
+
+    <div class="main_header--right">
+      <button class="print_btn">Print receipt</button>
+      <button class="add_to_calendar_btn">Add to calendar</button>
+    </div>
+    </div>
+
+  <!-- Booking cards start -->
+
+    <div class="main_cards">
+      <div class="welcome_card main_card">
+        <div class="welcome_card--header">
+          <h1>WELCOME CARD</h1>
+          <div><img src="./assets/images/icon-sun.svg" alt="sun svg"></div>
+        </div>
+
+  <!-- Note from host card -->
+
+        <div class="welcome_card--contents">
+             <i>A note from your host, <span>Margaux.</span></i>
+             <p>We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.</p>
+        </div>
+
+        <div class="welcome_card--footer">
+          <p class="welcome_card--room">ROOM</p>
+          <p class="welcome_card--room-name">La Garrigue</p>
+        </div>
+      </div>
+
+        <!-- Receipt card -->
+
+      <div class="receipt_card main_card">
+
+        <div class="receipt_card--header receipt_card--flex">
+          <div class="receipt_card--header-left">
+            <h2>RECEIPT</h2>
+            <p>Your stay</p>
+          </div>
+
+          <div class="receipt_card--header-right">
+            <p>№ MS-2026</p>
+            <p>0421-AH</p>
+          </div>
+
+        </div>
+
+        <div class="receipt_card--checkin_checkout receipt_card--flex">
+          <div class="receipt_card--checkin">
+            <p>CHECK IN</p>
+            <p class="reciept_card--month">25 Apr</p>
+            <p>Saturday · 15:00</p>
+          </div>
+          <div class="receipt_card--checkout">
+            <p>CHECK OUT</p>
+            <p class="reciept_card--month">29 Apr</p>
+            <p>Wednesday · 11:00</p>
+          </div>
+
+        </div>
+
+        <div class="receipt_card--contents">
+          <div class="receipt_card--flex">
+            <p>Room · La Garrigue · 4 nights</p>
+          <p>€ 620.00</p>
+          </div>
+          <div class="receipt_card--flex">
+            <p>Breakfast · 2 guests</p>
+            <p>€ 96.00</p>
+          </div>
+          <div class="receipt_card--flex">
+          <p>Tourist tax</p>
+          <p>€ 14.40</p>
+          </div>
+      </div>
+      
+      <div class="receipt_card--footer">
+      <div class="receipt_card--total receipt_card--flex">
+          <p>TOTAL PAID</p>
+          <i>€ 730.40</i>
+      </div>
+
+      <div class="receipt_card--paid receipt_card--flex">
+          <p>Paid · Wise · GBP</p>
+            <!-- Barcode image -->
+
+          <div class="receipt_card--barcode"><img src="./assets/images/icon-barcode.svg" alt="barcode svg"></div> 
+
+      </div>
+      </div>
+    </div>
+      </div>
+
+  
+
+        <!-- Booking cards end -->
+
+  <!-- Guest info row starts -->
+
+    
     <div id="main__cardfooter">
         <section class="main__card--section">
 
@@ -114,6 +255,16 @@
         </section>
     </div>
 
+  
 
+  <!-- Guest info row ends -->
+
+  <!-- Main content ends -->
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+  </main>
 </body>
 </html>
