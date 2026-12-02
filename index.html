@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,7 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,SOFT@1,9..144,50&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="/reset.css">
- <link rel="stylesheet" href="./index.css">
+<link rel="stylesheet" href="./index.css">
+<link rel="stylesheet" href="style.css">  
 
   <title>Frontend Mentor | Hotel booking confirmation page</title>
 
@@ -25,9 +27,64 @@
 
   <!-- Sidebar starts -->
 
-  <!-- Guest navigation -->
+<nav class="sidebar">
+         <div class="sidebar__header">
+            <img src="images/illustration-sun.svg" alt="sun logo" >
+            <h2 class="sidebar__header--text"><span class="sidebar__header--maison"><i>Maison</i></span> <p class="sidebar__header--soleil">Soleil</p></h2>
+            <img src="images/icon-menu.svg" alt="menu logo">
+            <hr>
+            <br>
+         </div>
 
-  <!-- Local weather -->
+        <div class="sidebar__body nav__hotel">
+
+            <div class="sidebar__body--whitebg"><a href="#" class="nav__hotel--icon">
+                <img src="images/icon-bed.svg" alt="bedicon">
+                <span>Your stay</span>
+                <span class="sidebar__body--notification">1</span>
+            </a></div>
+            <br>
+
+            <a href="#" class="nav__hotel--icon">
+                <img src="images/icon-house.svg" alt="houseicon">
+                <span>The house</span>
+            </a>
+            <br>
+            
+            <a href="#" class="nav__hotel--icon">
+                <img src="images/icon-pin.svg" alt="pinicon">
+                <span>Around town</span>
+            </a>
+            <br>
+
+            <a href="#" class="nav__hotel--icon">
+                <img src="images/icon-breakfast-outline.svg" alt="breakfasticon">
+                <span>Breakfast</span>
+            </a>
+            <br>
+            
+            <a href="#" class="nav__hotel--icon">
+                <img src="images/icon-mail.svg" alt="mailicon">
+                <span>Messages</span>
+            </a>
+            <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+        </div>
+
+        <div class="sidebar__temperature">
+                <p class="sidebar__temperature--day">Today in Cassis</p> <span class="sidebar__temperature--degree">27°</span> <p class="sidebar__temperature--sunny">Sunny · light breeze</p>
+        </div>
+        <br><hr>
+        <div class="sidebar__footer">
+                <p>Est. 1987</p>
+                <p>Maison Soleil · 12 Rue des </p>
+                <p>Oliviers · Cassis</p>
+                <p>&copy; 2026 Maison Soleil</p>
+        </div>
+        <br>
+
+    </nav>
+
 
   <!-- Sidebar ends -->
 
@@ -150,10 +207,54 @@
 
   <!-- Guest info row starts -->
 
-  <!-- Arrival -->
+    
+    <div id="main__cardfooter">
+        <section class="main__card--section">
 
-  <!-- Wifi -->
-  <!-- Breakfast -->
+            <div class="main__card--container3">
+            <section class="main__card--sectioncontainer3">
+                <div class="main__card--footer3">
+                    <p class="main__card--footer main__card--footer-text main__card--footer1-color"><img src="images/icon-key.svg" alt="key" class="main__card--footer1-img"> <pre class="main__card--footer-textbreak main__card--footer-text main__card--footer1-color">  ARRIVAL</pre><pre class="main__card--footer1-color" >  01</pre></p>
+                </div>
+                <h3>Check-in from 15:00</h3>
+                <p>Sat, 25 April</p>
+                <p>Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree</p>
+            </section>
+            </div><br>
+
+            <div class="main__card--container3">
+            <section class="main__card--sectioncontainer3">
+                <div class="main__card--footer3">
+                    <p class="main__card--footer main__card--footer-text main__card--footer2-color"><img src="images/icon-wifi.svg" alt="wifi" class="main__card--footer2-img"><pre class="main__card--footer-textbreak main__card--footer-text main__card--footer2-color"> WIFI</pre><pre class="main__card--footer2-color"> 02</pre></p>
+                </div>
+                <h3>Le Soleil · Guest</h3>
+                <p>Password below</p>
+                <div class="main__card--footer-guest">
+                    <div class="main__card--footer-guest-network">
+                    <span>NETWORK</span>  <span>Le Soleil · Guest</span>
+                    </div>
+                    <div>
+                    <p class=" main__card--footer-guest-network">PASSWORD <span id="main__card--footer-soleil">soleil-2026 <span id="main__card--footercopy">copy</span></span> </p>   
+                    </div>
+                </div>
+
+            </section>
+            </div><br>
+
+            <div class="main__card--container3">
+            <section class="main__card--sectioncontainer3">
+                <div class="main__card--footer3">
+                    <p class="main__card--footer main__card--footer-text main__card--footer3-color"><img src="images/icon-breakfast.svg" alt="breakfast" class="main__card--footer3-img "><pre class="main__card--footer-textbreak main__card--footer-text main__card--footer3-color"> BREAKFAST</pre><pre class="main__card--footer3-color"> 03</pre></p>
+                </div>
+                <h3 class="main__card--footer3-text">Served 8 - 10:30</h3>
+                <p class="main__card--footer3-text">On the terrace</p>
+                <p class="main__card--footer3-text">Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave me a note the night before.</p>
+            </section>
+            </div><br>
+
+        </section>
+    </div>
+
   
 
   <!-- Guest info row ends -->
