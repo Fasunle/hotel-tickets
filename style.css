@@ -4,10 +4,10 @@ body {
 
 .sidebar {
     height: 100%;
-    max-width: 300px;
+    max-width: 250px;
     width: 100%;
     left: 0;
-    position: fixed;
+    position: fix;
     top: 0;
     background-color: #FBF6F0;
 }
@@ -74,7 +74,7 @@ img[src*='icon-menu.svg'] {
 
 .sidebar__temperature {
     margin-top: auto;
-    padding: 20px;
+    padding: 2px 10px 2px 10px;
     background-color: #F4D98A;
     border-radius: 10px;
     font-size: larger;
@@ -82,7 +82,7 @@ img[src*='icon-menu.svg'] {
     font-size: 25px;
     box-sizing: border-box;
     max-width: 250px;
-    max-height: 250px;
+    max-height: 190px;
 }
 
 .sidebar__footer {
@@ -91,7 +91,6 @@ img[src*='icon-menu.svg'] {
     text-transform: uppercase;
     gap: 3px;
 }
-
 
 .main__card--container3 {
     box-sizing: border-box;
@@ -180,4 +179,10 @@ img[src*='icon-menu.svg'] {
     color: gray;
     margin-left: 5px;
     margin-bottom: 3px;
+}
+
+.main__card--section {
+    margin-left: 260px;
+    display: flex;
+    flex-direction: row;
 }
