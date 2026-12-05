@@ -1,134 +1,184 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,SOFT@1,9..144,50&display=swap" rel="stylesheet">
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,SOFT@1,9..144,50&display=swap"
+      rel="stylesheet"
+    />
 
-<link rel="stylesheet" href="/reset.css">
- <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="/reset.css" />
+    <link rel="stylesheet" href="./index.css" />
 
-  <title>Frontend Mentor | Hotel booking confirmation page</title>
+    <title>Frontend Mentor | Hotel booking confirmation page</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Sidebar starts -->
 
+    <!-- Guest navigation -->
 
-  <!-- Sidebar starts -->
+    <!-- Local weather -->
 
-  Maison Soleil
+    <!-- Sidebar ends -->
 
-  <!-- Guest navigation -->
-  Your stay
-  1
-  The house
-  Around town
-  Breakfast
-  Messages
+    <!-- Main content starts -->
+    <main class="main-content">
+      <div class="mobile-header">
+        <div class="mobile-header--left">
+          <img
+            src="./assets/images/illustration-sun.svg"
+            alt="illustration sun"
+          />
+          <div>
+            <h1><span class="mobile-header__left-brandName">Maison</span></h1>
+            <h1>Soleil</h1>
+          </div>
+        </div>
 
-  <!-- Local weather -->
-  Today in Cassis
-  27°
-  Sunny · light breeze
+        <div class="mobile-header__right">
+          <img src="./assets/images/icon-menu.svg" alt="menu svg" />
+        </div>
+      </div>
 
-  Est. 1987
-  Maison Soleil · 12 Rue des Oliviers · Cassis
-  © 2026 Maison Soleil
+      <div class="main-header">
+        <div class="main-header__left">
+          <p class="booking_confirmed">BOOKING · CONFIRMED</p>
+          <p class="mobile-header__greeting">Bienvenue, <span class="main-header__left-guest-name">Lucia.</span></p>
+        </div>
 
-  <!-- Sidebar ends -->
+        <div class="main-header__right">
+          <button class="print-btn">Print receipt</button>
+          <button class="add-to-calendar__btn">Add to calendar</button>
+        </div>
+      </div>
 
-  <!-- Main content starts -->
-   <main>
+      <!-- Booking cards start -->
 
-  Booking · Confirmed
-  Bienvenue, Lucia.
+      <div class="main-cards">
+        <div class="welcome-card main-card">
+          <div class="welcome-card__header">
+            <h1>WELCOME CARD</h1>
+            <div><img src="./assets/images/icon-sun.svg" alt="sun svg" /></div>
+          </div>
 
-  Print receipt
-  Add to calendar
+          <!-- Note from host card -->
 
-  <!-- Booking cards start -->
+          <div class="welcome-card__contents">
+            <i>A note from your host, <span class="welcome-card__host-name">Margaux.</span></i>
+            <p>
+              We're so glad you're coming. The shutters will be open, the
+              lemonade cold, and the cat - Poivre - pretending not to notice
+              you.
+            </p>
+          </div>
 
-  <!-- Receipt card -->
-  Receipt
-  № MS-2026
-  0421-AH
+          <div class="welcome-card__footer">
+            <p class="welcome-card__room">ROOM</p>
+            <p class="welcome-card__room-name">La Garrigue</p>
+          </div>
+        </div>
 
-  Your stay
+        <!-- Receipt card -->
 
-  Check in
-  25 Apr
-  Saturday · 15:00
+        <div class="receipt-card main-card">
+          <div class="receipt-card__header receipt-card__flex">
+            <div class="receipt-card__header-left">
+              <h2>RECEIPT</h2>
+              <p>Your stay</p>
+            </div>
 
-  Check out
-  29 Apr
-  Wednesday · 11:00
+            <div class="receipt-card__header-right">
+              <p>№ MS-2026</p>
+              <p>0421-AH</p>
+            </div>
+          </div>
 
-  Room · La Garrigue · 4 nights
-  € 620.00
-  Breakfast · 2 guests
-  € 96.00
-  Tourist tax
-  € 14.40
+          <div class="receipt-card__checkin_checkout receipt-card__flex">
+            <div class="receipt-card__checkin">
+              <p>CHECK IN</p>
+              <p class="receipt-card__month">25 Apr</p>
+              <p>Saturday · 15:00</p>
+            </div>
+            <div class="receipt-card__checkout">
+              <p>CHECK OUT</p>
+              <p class="receipt-card__month">29 Apr</p>
+              <p>Wednesday · 11:00</p>
+            </div>
+          </div>
 
-  Total paid
-  € 730.40
+          <div class="receipt-card__contents">
+            <div class="receipt-card__flex">
+              <p>Room · La Garrigue · 4 nights</p>
+              <p>€ 620.00</p>
+            </div>
+            <div class="receipt-card__flex">
+              <p>Breakfast · 2 guests</p>
+              <p>€ 96.00</p>
+            </div>
+            <div class="receipt-card__flex">
+              <p>Tourist tax</p>
+              <p>€ 14.40</p>
+            </div>
+          </div>
 
-  Paid · Wise · GBP
-  <!-- Barcode image -->
+          <div class="receipt-card__footer">
+            <div class="receipt-card__total receipt-card__flex">
+              <p>TOTAL PAID</p>
+              <i>€ 730.40</i>
+            </div>
 
-  <!-- Note from host card -->
-  Welcome
-  A note from your host, Margaux.
-  We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.
-  Room
-  La Garrigue
+            <div class="receipt-card__paid receipt-card__flex">
+              <p>Paid · Wise · GBP</p>
+              <!-- Barcode image -->
 
-  <!-- Booking cards end -->
+              <div class="receipt-card__barcode">
+                <img src="./assets/images/icon-barcode.svg" alt="barcode svg" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <!-- Guest info row starts -->
+      <!-- Booking cards end -->
 
-  <!-- Arrival -->
-  Arrival
-  01
-  Check-in from 15:00
-  Sat, 25 April
-  Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.
+      <!-- Guest info row starts -->
 
-  <!-- Wifi -->
-  Wifi
-  02
-  Le Soleil · Guest
-  Password below
-  Network
-  Le Soleil · Guest
-  Password
-  soleil-2026
-  Copy
+      <!-- Arrival -->
 
-  <!-- Breakfast -->
-  Breakfast
-  03
-  Served 8 - 10:30
-  On the terrace
-  Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.
+      <!-- Wifi -->
+      <!-- Breakfast -->
 
-  <!-- Guest info row ends -->
+      <!-- Guest info row ends -->
 
-  <!-- Main content ends -->
+      <!-- Main content ends -->
 
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-  </main>
-</body>
+      <footer class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a
+        >. Coded by <a href="#">Your Name Here</a>.
+      </footer>
+    </main>
+  </body>
 </html>

@@ -3,6 +3,7 @@
   --primary: hsl(33, 15%, 15%);
 
   --white: hsl(0, 0%, 100%);
+  --offWhite: hsl(36, 22%, 86%);
   --yellowSun: hsl(44, 84%, 75%);
   --boldTerracotta: hsl(15, 74%, 41%);
   --mediumBlue: hsl(230, 49%, 56%);
@@ -19,16 +20,266 @@
   /* screen sizes */
   --mobileScreen: 375px;
   --desktopScreen: 1440px;
-
 }
 
 body {
   background-color: var(--bg-color);
   font-size: var(--fontSize);
+  padding: 1rem;
+  color: var(--primary);
 }
 
-.header {
-  color: var(--primary);
-  opacity: 50%;
+.mobile-header__left-brandName {
+  color: var(--boldTerracotta);
+  font-style: italic;
+}
+.mobile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--primary);
+}
+
+.mobile-header img {
+  width: 2.5rem;
+  aspect-ratio: 1;
+}
+
+.mobile-header__left {
+  display: flex;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.mobile-header__greeting {
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.main-header__left-guest-name {
+  font-weight: 700;
+  color: var(--boldTerracotta);
+  font-size: 1.7rem;
+}
+
+.mobile-header__right {
+  width: 2rem;
+  aspect-ratio: 1;
+  padding: 5px;
+  border: 1px groove var(--primary);
+  opacity: 0.5;
+  border-radius: 5px;
+}
+
+.booking_confirmed {
+  font-size: 1rem;
+  font-weight: 400;
+  opacity: 0.6;
+  font-family: var(--font-dm-mono);
+  letter-spacing: 0.3px;
+}
+
+.mobile-header__greeting {
   font-size: 2rem;
+  font-weight: 600;
+}
+
+.main-header__right {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.print-btn:hover {
+  background-color: var(--primary);
+  color: var(--bg-color);
+  transition-duration: 500ms;
+}
+
+.print-btn {
+  font-size: 1rem;
+  font-weight: 600;
+  padding-inline: 1rem;
+  padding-block: 2px;
+  border: 1px solid var(--primary);
+  border-radius: 2rem;
+  background-color: var(--bg-color);
+  color: var(--primary);
+}
+
+.add-to-calendar__btn {
+  font-size: 1rem;
+  font-weight: 600;
+  padding-inline: 1rem;
+  padding-block: 2px;
+  border: 1px solid var(--primary);
+  border-radius: 2rem;
+  background-color: var(--primary);
+  color: var(--bg-color);
+}
+
+.add-to-calendar__btn:hover {
+  background-color: var(--bg-color);
+  color: var(--primary);
+  transition-duration: 500ms;
+}
+
+.welcome-card {
+  background-color: var(--boldTerracotta);
+  color: var(--offWhite);
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0px 0px 10px 0px var(--boldTerracotta);
+  transform: rotate(3deg);
+  z-index: 10;
+}
+
+.welcome-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px dashed var(--white);
+  opacity: 0.8;
+}
+
+.welcome-card__host-name {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--white);
+  opacity: 0.8;
+}
+
+.welcome-card__contents i {
+  color: var(--yellowSun);
+  font-size: 1.25rem;
+}
+
+.welcome-card__room {
+  font-size: 10px;
+}
+
+.welcome-card__room-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.receipt-card__flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.receipt-card {
+  background-color: var(--offWhite);
+  border-radius: 10px;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  box-shadow: 0px 0px 10px 0px var(--primary);
+}
+
+.receipt-card p,
+h2 {
+  opacity: 0.7;
+}
+
+.receipt-card__header-left p {
+  font-size: 1.5rem;
+  font-weight: 500;
+  opacity: 1;
+}
+
+.receipt-card__month {
+  font-size: 1.5rem;
+  font-weight: 900;
+  font-family: var(--font-fraunces);
+}
+
+.receipt-card__checkin_checkout {
+  text-align: center;
+  border-block: 1px dotted var(--primary);
+  padding-block: 0.5rem;
+}
+
+.receipt-card__contents {
+  padding-block: 10px;
+  gap: 10px;
+}
+
+.receipt-card__footer {
+  border-top: 1px dotted var(--primary);
+  padding-block: 10px;
+}
+
+.receipt-card__total i {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: var(--font-fraunces);
+}
+
+@media (min-width: 600px) {
+  main-content {
+    padding: 2rem;
+  }
+
+  .mobile-header {
+    display: none;
+  }
+
+  .main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .main-cards {
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+  .welcome-card {
+    max-width: 300px;
+    transform: rotate(4.4deg);
+    position: absolute;
+    top: 0%;
+    left: 55.5%;
+  }
+
+  .welcome-card:hover {
+    transform: rotate(5deg) scale(1.05);
+    transition-duration: 300ms;
+    z-index: 100;
+  }
+
+  .welcome-card span {
+    font-size: 3rem;
+  }
+
+  .welcome-card--footer {
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .receipt-card {
+    min-width: 300px;
+    transform: rotate(-4.5deg);
+    position: absolute;
+    top: 0%;
+    left: 30%;
+  }
+
+  .receipt-card:hover {
+    transform: rotate(-6deg) scale(1.05);
+    transition-duration: 300ms;
+    z-index: 100;
+  }
+
+  .attribution {
+    position: absolute;
+    bottom: 0;
+    right: 50%;
+  }
 }
